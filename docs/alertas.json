@@ -1,5 +1,13 @@
 [
 {
+"clave": "off|Cuatricentenario|2026-12-03 20:41",
+"tipo": "se fue",
+"circuito": "Cuatricentenario",
+"hora_evento": "2026-12-03 20:41",
+"texto": "⚡ Se fue la luz en Cuatricentenario a las 20:41.",
+"detectada": "2026-12-03 23:05"
+},
+{
 "clave": "on|Cuatricentenario|2026-11-29 17:55",
 "tipo": "volvió",
 "circuito": "Cuatricentenario",
