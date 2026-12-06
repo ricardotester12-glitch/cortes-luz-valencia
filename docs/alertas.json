@@ -1,5 +1,15 @@
 [
 {
+"clave": "aviso|2026-12-06 20:23",
+"tipo": "aviso",
+"circuito": "Cuatricentenario",
+"hora_evento": "2026-12-06 20:23",
+"texto": "⏰ En ~44 min (a las 20:23) empieza un bloque de cortes en Valencia Norte.\nProbabilidad de que le toque a Cuatricentenario: 47%.\nRiesgo en las próximas 3 h: 52%.\nYa arrancó Norte1, Viñedo1, que suele apagarse antes que tú.",
+"detectada": "2026-12-06 19:39",
+"enviada": true,
+"correo": false
+},
+{
 "clave": "off|Cuatricentenario|2026-12-06 12:19",
 "tipo": "se fue",
 "circuito": "Cuatricentenario",
