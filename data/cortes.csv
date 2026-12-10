@@ -2963,7 +2963,7 @@ ValenciaNorte,Ceiba,2026-12-08 17:28,2026-12-08 20:50,,"Camoruco, Kerdell, LasAc
 Naguanagua,Barbula,2026-12-08 17:35,2026-12-08 20:26,,"CascoCentral, Guayabal, LaCampiña1, LaFlorida, LasQuintas2, LosGuayabitos"
 SanDiego,Morro2,2026-12-08 17:42,2026-12-08 20:45,,"LaEsmeraldaABC, Morro2, TerrazasdeSanDiego"
 SanDiego,Petrocasa/Cumaca,2026-12-08 17:45,,2026-12-08 20:52,"CasaVerde, CentroSanDiego, Colonial, Josefinas1, Josefinas2, LasTrinitarias, ManantialDorado, ParqueCampestreLaCumaca, PaulaBerbecia, PiedeMonteChalet, PuebloLaCumaca, SabanadelMedio, TerrazasdeSanDiegoCountry, TizianaVilla, UAM, VillasLaPonderosa, VillasManantialCountry, VillasSanDiegoCountryClub, VillasSanRafael, VillasdeAlcalá, VillasdelCampo, ZPI12"
-ValenciaNorte,SabanaLarga,2026-12-08 17:52,,2026-12-09 08:58,Prebo1
+ValenciaNorte,SabanaLarga,2026-12-08 17:52,2026-12-09 13:30,2026-12-09 08:58,Prebo1
 SanDiego,Cumaca,2026-12-08 18:03,,2026-12-08 20:52,"Abadia, Amazonia, Bosqueserino, CentroComercialeIndustrialMonteReal, ComplejoAntonioPadrón, ComplejoIndustrialVenecia, CondominiosMonteserino, DivinoNiño, LasMajaguas, LosFrailes, MonteserinoBloques, MonteserinoCasas, SanFrancisco, SantaCruz, SeminarioArquidiocesano, Vajagreda, Valparaiso, VillaBahia, VillaMaporal, VillaParaiso, VillasLaFontana, ZISanAntonio"
 ValenciaNorte,SabanaLarga,2026-12-08 18:35,2026-12-08 20:53,,Prebo1
 ValenciaNorte,Casupo,2026-12-08 19:30,2026-12-08 21:16,,"ElBosque, ElParral, GranjaLasPalmas, LosNisperos, Manguita, TerrazasdeLosNisperos"
@@ -2985,3 +2985,19 @@ Naguanagua,Carabobo,2026-12-09 08:54,,2026-12-09 08:54,"Granja1, Granja2"
 ValenciaNorte,Carabobo,2026-12-09 08:54,,2026-12-09 08:58,"Carabobo, ElRecreo, Guaparo, LaCeiba, Majay"
 ValenciaNorte,SanJose,2026-12-09 08:55,,2026-12-09 08:58,"Flores, LosColorados, PadreAlfonso, SanJose"
 ValenciaNorte,Viñedo2,2026-12-09 08:57,,2026-12-09 08:58,LaViña
+SanDiego,Tulipan,2026-12-09 11:47,2026-12-09 17:49,,"CountryParkVillaserino, ElRemanso, ElTulipan, MonteCarmelo, MonteSinai, TrigaldeSanDiego, VallesdelNogal, VillaJardin, VillasLasCaracaras"
+Naguanagua,Granja,2026-12-09 13:57,2026-12-09 16:53,,"LasQuintas1, LasQuintas2, LasQuintas3"
+SanDiego,Cumaca,2026-12-09 14:00,2026-12-09 20:13,,"Abadia, Amazonia, Bosqueserino, CentroComercialeIndustrialMonteReal, ComplejoAntonioPadrón, ComplejoIndustrialVenecia, CondominiosMonteserino, DivinoNiño, LasMajaguas, LosFrailes, MonteserinoBloques, MonteserinoCasas, SanFrancisco, SantaCruz, SeminarioArquidiocesano, Vajagreda, Valparaiso, VillaBahia, VillaMaporal, VillaParaiso, VillasLaFontana, ZISanAntonio"
+Naguanagua,Manantial,2026-12-09 14:46,2026-12-09 18:10,,"CascoCentral, ElRincón, Guayabal, LaBegoña, LosGuayabitos, Tazajal"
+SanDiego,Morro1,2026-12-09 14:46,2026-12-09 20:49,,"ElPoblado, LagunaClub, LosAndes1y2, Morro1, ResidenciasMontemayor, Sansur, ValledeOro, Yuma1, Yuma2, Yuma26"
+Naguanagua,Hospital,2026-12-09 14:48,2026-12-09 18:20,,"CDJardínMañongo, Mañongo, PalmaReal"
+SanDiego,Morro2,2026-12-09 14:48,2026-12-09 20:48,,"LaEsmeraldaABC, Morro2, TerrazasdeSanDiego"
+Naguanagua,Barbula,2026-12-09 14:50,2026-12-09 18:36,,"CascoCentral, Guayabal, LaCampiña1, LaFlorida, LasQuintas2, LosGuayabitos"
+SanDiego,Esmeralda,2026-12-09 14:53,2026-12-09 20:53,,"LaEsmeraldaDEFGH, LasGaviotas, LomasdeLaEsmeralda, ValleVerde"
+Naguanagua,TrigalNorte,2026-12-09 14:56,2026-12-09 18:06,,"GonzalezPlaza, Manantial, PalmaReal, TerrazasdeNaguanagua, ValleAlto"
+SanDiego,Mantex,2026-12-09 15:27,2026-12-09 20:57,,"AltosdelParaiso, CampoSolo, CdBernardoNuñez, LosArales, Paraiso, SantaAna, ZPI13"
+Naguanagua,Cafetal,2026-12-09 16:55,2026-12-09 20:15,,"BarrioUnion, Cafetal, ElPinar, LaBegoña, LaCampiña2, LosCandiles, Naranjal1, Naranjal2, Rotafé, Tarapio"
+ValenciaNorte,Norte2,2026-12-09 17:08,2026-12-10 00:18,,"ElRecreo, LaAlegría, LaViña"
+ValenciaNorte,Valencia1,2026-12-09 18:37,2026-12-09 21:50,,"Flores, LaRosarito, LomasdelEste"
+Naguanagua,Barbula,2026-12-09 20:23,2026-12-09 20:35,,"CascoCentral, Guayabal, LaCampiña1, LaFlorida, LasQuintas2, LosGuayabitos"
+ValenciaNorte,Cuatricentenario,2026-12-09 21:37,2026-12-10 00:15,,"ElBosque, LosMangos, ParqueMirador, TerrazasdeLosNisperos"
