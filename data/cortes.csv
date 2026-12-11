@@ -3031,7 +3031,7 @@ ValenciaNorte,SabanaLarga,2026-12-10 11:57,,2026-12-10 15:45,"AguaBlanca, Prebo1
 ValenciaNorte,Viñedo2,2026-12-10 12:10,2026-12-10 12:32,,LaViña
 ValenciaNorte,Guaparo2,2026-12-10 13:18,2026-12-10 13:25,,"Carabobo, LaAlegría, LasClavelinas, Majay, Mañonguito, TrigalNorte"
 ValenciaNorte,Norte2,2026-12-10 13:18,2026-12-10 13:25,,"ElRecreo, LaAlegría, LaViña"
-SanDiego,Tulipan,2026-12-10 13:40,,2026-12-10 14:17,"CountryParkVillaserino, ElRemanso, ElTulipan, MonteCarmelo, MonteSinai, TrigaldeSanDiego, VallesdelNogal, VillaJardin, VillasLasCaracaras"
+SanDiego,Tulipan,2026-12-10 13:40,2026-12-10 20:06,2026-12-10 14:17,"CountryParkVillaserino, ElRemanso, ElTulipan, MonteCarmelo, MonteSinai, TrigaldeSanDiego, VallesdelNogal, VillaJardin, VillasLasCaracaras"
 ValenciaNorte,AvBolivar,2026-12-10 13:40,,2026-12-10 15:45,"Ateneo, Camoruco, Caribbean, CentroNorte, ElViñedo, Flores, Kerdell, LasAcacias, LasChimeneas, LosColorados, LosNaranjos, LosSauces, Miranda, PadreAlfonso, Prebol, SanJose"
 ValenciaNorte,Ceiba,2026-12-10 13:40,,2026-12-10 15:45,"Camoruco, Kerdell, LasAcacias, Miranda"
 ValenciaNorte,Chimeneas,2026-12-10 13:40,,2026-12-10 15:45,"LaIsabela, LasChimeneas"
@@ -3040,3 +3040,9 @@ ValenciaNorte,Viñedo1,2026-12-10 13:40,,2026-12-10 15:45,"ElViñedo, LaViña, P
 Naguanagua,Trincheras,2026-12-10 13:59,,2026-12-10 14:14,"Altamira, Carialinda, LaCoromoto, LaEntrada, LosMerecures"
 Naguanagua,Barbula,2026-12-10 14:00,,2026-12-10 14:14,"CascoCentral, Guayabal, LaCampiña1, LaFlorida, LasQuintas2, LosGuayabitos"
 ValenciaNorte,Norte1,2026-12-10 14:00,,2026-12-10 15:45,"Ateneo, Camoruco, CampoAlegre, Caribbean, Chaguaramal, LosNaranjos, Prebol, SanJosedeTarbes, SantaCecilia, ValleBlanco"
+ValenciaNorte,Guaparo1,2026-12-10 18:13,2026-12-10 21:28,,"Guaparo, LaCeiba, LaViña, Mañonguito, PiedrasPintadas, TrigalNorte"
+SanDiego,Petrocasa/Cumaca,2026-12-10 18:20,2026-12-11 00:05,,"CasaVerde, CentroSanDiego, Colonial, Josefinas1, Josefinas2, LasTrinitarias, ManantialDorado, ParqueCampestreLaCumaca, PaulaBerbecia, PiedeMonteChalet, PuebloLaCumaca, SabanadelMedio, TerrazasdeSanDiegoCountry, TizianaVilla, UAM, VillasLaPonderosa, VillasManantialCountry, VillasSanDiegoCountryClub, VillasSanRafael, VillasdeAlcalá, VillasdelCampo, ZPI12"
+ValenciaNorte,Guaparo2,2026-12-10 20:03,2026-12-10 23:50,,"Carabobo, LaAlegría, LasClavelinas, Majay, Mañonguito, TrigalNorte"
+ValenciaNorte,Soublette2,2026-12-10 20:05,2026-12-10 23:52,,"LosNisperos, Oviedo"
+Naguanagua,Hospital,2026-12-10 21:20,2026-12-11 03:20,,"CDJardínMañongo, Mañongo, PalmaReal"
+SanDiego,Cumaca,2026-12-10 22:36,2026-12-10 22:41,,"Abadia, Amazonia, Bosqueserino, CentroComercialeIndustrialMonteReal, ComplejoAntonioPadrón, ComplejoIndustrialVenecia, CondominiosMonteserino, DivinoNiño, LasMajaguas, LosFrailes, MonteserinoBloques, MonteserinoCasas, SanFrancisco, SantaCruz, SeminarioArquidiocesano, Vajagreda, Valparaiso, VillaBahia, VillaMaporal, VillaParaiso, VillasLaFontana, ZISanAntonio"
