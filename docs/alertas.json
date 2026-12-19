@@ -1,5 +1,15 @@
 [
 {
+"clave": "on|Cuatricentenario|2026-12-19 12:21",
+"tipo": "volvió",
+"circuito": "Cuatricentenario",
+"hora_evento": "2026-12-19 15:45",
+"texto": "✅ Volvió la luz en Cuatricentenario a las 15:45 (duró 3h 24m).\nLo más probable es que tengas luz al menos hasta las 18:44.",
+"detectada": "2026-12-19 16:46",
+"enviada": true,
+"correo": false
+},
+{
 "clave": "off|Cuatricentenario|2026-12-19 12:21",
 "tipo": "se fue",
 "circuito": "Cuatricentenario",
