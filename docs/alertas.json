@@ -1,5 +1,25 @@
 [
 {
+"clave": "on|Cuatricentenario|2026-12-27 21:24",
+"tipo": "volvió",
+"circuito": "Cuatricentenario",
+"hora_evento": "2026-12-28 00:31",
+"texto": "✅ Volvió la luz en Cuatricentenario a las 00:31 (duró 3h 7m).\nLo más probable es que tengas luz al menos hasta las 12:17.",
+"detectada": "2026-12-28 06:18",
+"enviada": true,
+"correo": false
+},
+{
+"clave": "resumen|2026-12-28",
+"tipo": "resumen",
+"circuito": "Cuatricentenario",
+"hora_evento": "2026-12-28 06:18",
+"texto": "📋 Pronóstico de hoy para Cuatricentenario (Valencia Norte).\nProbabilidad de que el corte arranque en cada bloque:\n• 09:20  2%\n• 11:50  20%\n• 15:31  7%\n• 18:35  11%\n• 21:53  7%\nRiesgo en las próximas 6 h: 14%.",
+"detectada": "2026-12-28 06:18",
+"enviada": true,
+"correo": false
+},
+{
 "clave": "off|Cuatricentenario|2026-12-27 21:24",
 "tipo": "se fue",
 "circuito": "Cuatricentenario",
