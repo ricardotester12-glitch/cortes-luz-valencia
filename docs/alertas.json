@@ -1,5 +1,15 @@
 [
 {
+"clave": "resumen|2027-01-01",
+"tipo": "resumen",
+"circuito": "Cuatricentenario",
+"hora_evento": "2027-01-01 06:13",
+"texto": "📋 Pronóstico de hoy para Cuatricentenario (Valencia Norte).\nProbabilidad de que el corte arranque en cada bloque:\n• 09:12  3%\n• 11:50  14%\n• 15:10  10%\n• 18:20  10%\n• 22:09  6%\nRiesgo en las próximas 6 h: 16%.",
+"detectada": "2027-01-01 06:13",
+"enviada": true,
+"correo": false
+},
+{
 "clave": "resumen|2026-12-29",
 "tipo": "resumen",
 "circuito": "Cuatricentenario",
